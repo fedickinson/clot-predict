@@ -1,0 +1,279 @@
+[
+  {
+    "id": "P001",
+    "name": "Sarah M.",
+    "age": 58,
+    "gender": "F",
+    "cancerType": "Pancreatic Adenocarcinoma",
+    "stage": "III",
+    "khoranaScore": 4,
+    "riskScore": 78,
+    "riskLevel": "high",
+    "catAssay": {
+      "lagTime": 2.1,
+      "peakThrombin": 385,
+      "timeToPeak": 6.8,
+      "etp": 2840,
+      "thrombogram": [
+        {"time": 0, "thrombin": 0},
+        {"time": 1, "thrombin": 8},
+        {"time": 2, "thrombin": 25},
+        {"time": 3, "thrombin": 85},
+        {"time": 4, "thrombin": 180},
+        {"time": 5, "thrombin": 295},
+        {"time": 6, "thrombin": 360},
+        {"time": 7, "thrombin": 385},
+        {"time": 8, "thrombin": 370},
+        {"time": 9, "thrombin": 320},
+        {"time": 10, "thrombin": 250},
+        {"time": 12, "thrombin": 140},
+        {"time": 15, "thrombin": 45},
+        {"time": 20, "thrombin": 5}
+      ]
+    },
+    "emrData": {
+      "bmi": 28.3,
+      "plateletCount": 425000,
+      "hemoglobin": 10.2,
+      "dDimer": 2.1,
+      "recentChemo": true,
+      "mobility": "reduced"
+    },
+    "riskFactors": [
+      {
+        "name": "Elevated Peak Thrombin",
+        "contribution": 35,
+        "description": "Peak thrombin generation measured by CAT assay indicates increased coagulation potential",
+        "value": "385 nM",
+        "normalRange": "150-300 nM",
+        "dataSource": "CAT Assay",
+        "clinicalContext": "Peak thrombin levels above 300 nM indicate hypercoagulability. At 385 nM, this patient shows 28% higher peak thrombin than normal, significantly increasing the risk of inappropriate clot formation. CAT assays measure the body's ability to generate thrombin, the key enzyme in blood clotting."
+      },
+      {
+        "name": "Pancreatic Cancer",
+        "contribution": 25,
+        "description": "Pancreatic adenocarcinoma is classified as a very high-risk malignancy for VTE",
+        "value": "Stage III",
+        "normalRange": "N/A",
+        "dataSource": "Clinical",
+        "clinicalContext": "Pancreatic cancer patients have the highest VTE risk among all cancer types, with rates of 20-30%. The cancer produces procoagulant factors and mucins that directly activate the clotting cascade. Advanced stage (III) further increases risk due to tumor burden and systemic effects."
+      },
+      {
+        "name": "Elevated Platelet Count",
+        "contribution": 20,
+        "description": "Thrombocytosis detected in recent laboratory work",
+        "value": "425,000/μL",
+        "normalRange": "150,000-350,000/μL",
+        "dataSource": "EMR",
+        "clinicalContext": "Platelet counts above 350,000/μL indicate thrombocytosis, which increases clotting risk. Platelets are the first cells to respond to blood vessel injury and initiate clot formation. Excess platelets mean more available to form inappropriate clots in the venous system."
+      },
+      {
+        "name": "Active Chemotherapy",
+        "contribution": 15,
+        "description": "Currently receiving chemotherapy treatment",
+        "value": "Recent treatment",
+        "normalRange": "N/A",
+        "dataSource": "EMR",
+        "clinicalContext": "Chemotherapy damages blood vessel endothelium and can cause platelet activation, both of which trigger clotting. Many chemotherapy agents also directly affect coagulation factors. VTE risk is highest in the first 3-6 months of treatment."
+      },
+      {
+        "name": "Reduced Mobility",
+        "contribution": 5,
+        "description": "Patient reports limited physical activity due to illness",
+        "value": "Reduced activity",
+        "normalRange": "Normal mobility",
+        "dataSource": "Clinical",
+        "clinicalContext": "Reduced mobility leads to venous stasis (slow blood flow), particularly in the legs. Stasis is one of the three components of Virchow's triad for thrombosis. Immobility prevents the muscle pump from aiding venous return, allowing blood to pool and potentially clot."
+      }
+    ]
+  },
+  {
+    "id": "P002",
+    "name": "James R.",
+    "age": 67,
+    "gender": "M",
+    "cancerType": "Non-Small Cell Lung Cancer",
+    "stage": "IV",
+    "khoranaScore": 3,
+    "riskScore": 82,
+    "riskLevel": "high",
+    "catAssay": {
+      "lagTime": 1.8,
+      "peakThrombin": 420,
+      "timeToPeak": 6.2,
+      "etp": 3100,
+      "thrombogram": [
+        {"time": 0, "thrombin": 0},
+        {"time": 1, "thrombin": 15},
+        {"time": 2, "thrombin": 45},
+        {"time": 3, "thrombin": 120},
+        {"time": 4, "thrombin": 240},
+        {"time": 5, "thrombin": 350},
+        {"time": 6, "thrombin": 410},
+        {"time": 7, "thrombin": 420},
+        {"time": 8, "thrombin": 405},
+        {"time": 9, "thrombin": 360},
+        {"time": 10, "thrombin": 280},
+        {"time": 12, "thrombin": 160},
+        {"time": 15, "thrombin": 60},
+        {"time": 20, "thrombin": 8}
+      ]
+    },
+    "emrData": {
+      "bmi": 24.1,
+      "plateletCount": 380000,
+      "hemoglobin": 9.8,
+      "dDimer": 2.8,
+      "recentChemo": true,
+      "mobility": "normal"
+    },
+    "riskFactors": [
+      {"name": "Very Elevated Peak Thrombin", "contribution": 38, "description": "CAT assay shows 420 nM (significantly elevated)"},
+      {"name": "Lung Cancer Stage IV", "contribution": 28, "description": "High-risk cancer type, advanced stage"},
+      {"name": "Elevated ETP", "contribution": 18, "description": "Thrombin potential at 3100 nM·min"},
+      {"name": "Elevated D-dimer", "contribution": 10, "description": "Marker of hypercoagulability"},
+      {"name": "Active Chemotherapy", "contribution": 6, "description": "Ongoing systemic treatment"}
+    ]
+  },
+  {
+    "id": "P003",
+    "name": "Emily K.",
+    "age": 52,
+    "gender": "F",
+    "cancerType": "Breast Cancer (HR+/HER2-)",
+    "stage": "II",
+    "khoranaScore": 2,
+    "riskScore": 48,
+    "riskLevel": "moderate",
+    "catAssay": {
+      "lagTime": 3.2,
+      "peakThrombin": 280,
+      "timeToPeak": 7.5,
+      "etp": 1650,
+      "thrombogram": [
+        {"time": 0, "thrombin": 0},
+        {"time": 1, "thrombin": 5},
+        {"time": 2, "thrombin": 12},
+        {"time": 3, "thrombin": 35},
+        {"time": 4, "thrombin": 80},
+        {"time": 5, "thrombin": 140},
+        {"time": 6, "thrombin": 210},
+        {"time": 7, "thrombin": 260},
+        {"time": 8, "thrombin": 280},
+        {"time": 9, "thrombin": 270},
+        {"time": 10, "thrombin": 240},
+        {"time": 12, "thrombin": 160},
+        {"time": 15, "thrombin": 70},
+        {"time": 20, "thrombin": 10}
+      ]
+    },
+    "emrData": {
+      "bmi": 26.8,
+      "plateletCount": 285000,
+      "hemoglobin": 11.8,
+      "dDimer": 0.9,
+      "recentChemo": true,
+      "mobility": "normal"
+    },
+    "riskFactors": [
+      {"name": "Stage II Breast Cancer", "contribution": 18, "description": "Moderate-risk cancer type"},
+      {"name": "Active Chemotherapy", "contribution": 15, "description": "Ongoing treatment"},
+      {"name": "Slightly Elevated BMI", "contribution": 8, "description": "BMI 26.8 (overweight)"},
+      {"name": "Normal CAT Assay", "contribution": 7, "description": "Within normal thrombin generation range"}
+    ]
+  },
+  {
+    "id": "P004",
+    "name": "Michael T.",
+    "age": 61,
+    "gender": "M",
+    "cancerType": "Colorectal Cancer",
+    "stage": "III",
+    "khoranaScore": 2,
+    "riskScore": 52,
+    "riskLevel": "moderate",
+    "catAssay": {
+      "lagTime": 2.9,
+      "peakThrombin": 310,
+      "timeToPeak": 7.1,
+      "etp": 1780,
+      "thrombogram": [
+        {"time": 0, "thrombin": 0},
+        {"time": 1, "thrombin": 6},
+        {"time": 2, "thrombin": 18},
+        {"time": 3, "thrombin": 55},
+        {"time": 4, "thrombin": 115},
+        {"time": 5, "thrombin": 190},
+        {"time": 6, "thrombin": 270},
+        {"time": 7, "thrombin": 305},
+        {"time": 8, "thrombin": 310},
+        {"time": 9, "thrombin": 295},
+        {"time": 10, "thrombin": 255},
+        {"time": 12, "thrombin": 170},
+        {"time": 15, "thrombin": 75},
+        {"time": 20, "thrombin": 12}
+      ]
+    },
+    "emrData": {
+      "bmi": 29.5,
+      "plateletCount": 320000,
+      "hemoglobin": 10.5,
+      "dDimer": 1.4,
+      "recentChemo": false,
+      "mobility": "normal"
+    },
+    "riskFactors": [
+      {"name": "Colorectal Cancer Stage III", "contribution": 22, "description": "GI cancer with moderate VTE risk"},
+      {"name": "Slightly Elevated Thrombin", "contribution": 15, "description": "Peak thrombin 310 nM (upper normal)"},
+      {"name": "Elevated BMI", "contribution": 10, "description": "BMI 29.5 (near obese)"},
+      {"name": "Mild D-dimer Elevation", "contribution": 5, "description": "D-dimer 1.4 μg/mL"}
+    ]
+  },
+  {
+    "id": "P005",
+    "name": "Robert L.",
+    "age": 70,
+    "gender": "M",
+    "cancerType": "Prostate Adenocarcinoma",
+    "stage": "I",
+    "khoranaScore": 0,
+    "riskScore": 22,
+    "riskLevel": "low",
+    "catAssay": {
+      "lagTime": 3.5,
+      "peakThrombin": 220,
+      "timeToPeak": 8.2,
+      "etp": 1380,
+      "thrombogram": [
+        {"time": 0, "thrombin": 0},
+        {"time": 1, "thrombin": 3},
+        {"time": 2, "thrombin": 8},
+        {"time": 3, "thrombin": 22},
+        {"time": 4, "thrombin": 50},
+        {"time": 5, "thrombin": 95},
+        {"time": 6, "thrombin": 145},
+        {"time": 7, "thrombin": 190},
+        {"time": 8, "thrombin": 215},
+        {"time": 9, "thrombin": 220},
+        {"time": 10, "thrombin": 210},
+        {"time": 12, "thrombin": 150},
+        {"time": 15, "thrombin": 65},
+        {"time": 20, "thrombin": 8}
+      ]
+    },
+    "emrData": {
+      "bmi": 25.2,
+      "plateletCount": 215000,
+      "hemoglobin": 13.5,
+      "dDimer": 0.5,
+      "recentChemo": false,
+      "mobility": "normal"
+    },
+    "riskFactors": [
+      {"name": "Early Stage Prostate Cancer", "contribution": 8, "description": "Low-risk cancer type"},
+      {"name": "No Active Chemotherapy", "contribution": 5, "description": "Under active surveillance"},
+      {"name": "Normal CAT Assay", "contribution": 5, "description": "Low thrombin generation"},
+      {"name": "Normal BMI", "contribution": 4, "description": "Healthy weight"}
+    ]
+  }
+]

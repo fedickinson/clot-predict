@@ -1,0 +1,54 @@
+{
+  "high": {
+    "riskLevel": "high",
+    "primary": "Initiate prophylactic anticoagulation with LMWH (enoxaparin 40mg subcutaneous daily)",
+    "alternatives": [
+      "Apixaban 2.5mg BID as DOAC alternative",
+      "Rivaroxaban 10mg daily for patients preferring oral therapy"
+    ],
+    "monitoring": [
+      "Weekly CBC for first month to monitor platelet count",
+      "Monthly anti-Xa levels for dose optimization",
+      "Bleeding risk assessment at each visit",
+      "Reassess VTE risk every 3 months"
+    ],
+    "contraindications": [
+      "Active bleeding or bleeding disorder",
+      "Platelet count <50,000/μL",
+      "Recent CNS surgery or hemorrhagic stroke",
+      "Severe renal impairment (CrCl <30 mL/min) - dose adjustment required"
+    ]
+  },
+  "moderate": {
+    "riskLevel": "moderate",
+    "primary": "Enhanced surveillance with monthly D-dimer monitoring and clinical assessment",
+    "alternatives": [
+      "Consider prophylactic anticoagulation if additional risk factors develop",
+      "Patient education on VTE warning signs and symptoms",
+      "Aggressive hydration and mobility encouragement"
+    ],
+    "monitoring": [
+      "Monthly D-dimer and platelet count",
+      "Platelet count every 2 weeks during active chemotherapy",
+      "Reassess risk if clinical status changes (hospitalization, new surgery)",
+      "CAT assay repeat in 3 months if risk factors worsen"
+    ],
+    "contraindications": []
+  },
+  "low": {
+    "riskLevel": "low",
+    "primary": "Routine monitoring with standard cancer care protocols",
+    "alternatives": [
+      "Patient education on VTE symptoms (leg swelling, chest pain, shortness of breath)",
+      "Encourage mobility and hydration during treatment",
+      "Pneumatic compression devices if hospitalized"
+    ],
+    "monitoring": [
+      "Standard lab monitoring per chemotherapy protocol",
+      "Reassess VTE risk if patient requires hospitalization",
+      "Annual CAT assay if cancer stage progresses",
+      "Monitor for new risk factors (surgery, central line placement)"
+    ],
+    "contraindications": []
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "modelPerformance": {
+    "auc": 0.78,
+    "sensitivity": 0.82,
+    "specificity": 0.74,
+    "khoranaAuc": 0.67
+  },
+  "trainingData": {
+    "patientCount": 400,
+    "institution": "Weill Cornell Medicine",
+    "dateRange": "2021-2023",
+    "vteEvents": 84
+  },
+  "validation": {
+    "status": "Clinical validation in progress",
+    "institutions": [
+      "Weill Cornell Medicine",
+      "Memorial Sloan Kettering Cancer Center"
+    ],
+    "publicationsCount": 2
+  },
+  "clinicalEvidence": {
+    "withoutProphylaxis": {
+      "lowRisk": 0.05,
+      "moderateRisk": 0.15,
+      "highRisk": 0.35
+    },
+    "withProphylaxis": {
+      "lowRisk": 0.02,
+      "moderateRisk": 0.06,
+      "highRisk": 0.12
+    }
+  },
+  "economicImpact": {
+    "vteEventCost": 25000,
+    "thrombogramCost": 125,
+    "aiAnalysisCost": 25,
+    "totalTestCost": 150
+  }
+}
