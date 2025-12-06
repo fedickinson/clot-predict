@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation, Link } from 'react-router-dom';
 import { WizardProvider } from './context/WizardContext';
 import { StepIndicator } from './components/common/StepIndicator';
 import { PatientSelection } from './pages/PatientSelection';
@@ -6,6 +6,8 @@ import { DataReview } from './pages/DataReview';
 import { RiskAssessment } from './pages/RiskAssessment';
 import { TreatmentRecommendations } from './pages/TreatmentRecommendations';
 import { Summary } from './pages/Summary';
+import { About } from './pages/About';
+import { Home } from './pages/Home';
 
 // Helper to get current step from URL
 const getCurrentStep = (pathname: string): number => {
@@ -50,18 +52,45 @@ function AppContent() {
           <p className="text-lg text-gray-600">Clinical Decision Support for VTE Risk Assessment</p>
         </div>
 
+        {/* Navigation Links */}
+        <div className="flex justify-center gap-6 mb-6">
+          <Link
+            to="/"
+            className="text-gray-600 hover:text-primary-600 transition-colors font-medium"
+          >
+            Home
+          </Link>
+          <span className="text-gray-300">|</span>
+          <Link
+            to="/step/1"
+            className="text-gray-600 hover:text-primary-600 transition-colors font-medium"
+          >
+            Demo
+          </Link>
+          <span className="text-gray-300">|</span>
+          <Link
+            to="/about"
+            className="text-gray-600 hover:text-primary-600 transition-colors font-medium"
+          >
+            About
+          </Link>
+        </div>
+
         {/* Step Indicator */}
-        <StepIndicator currentStep={currentStep} totalSteps={5} />
+        {!location.pathname.includes('/about') && location.pathname !== '/' && (
+          <StepIndicator currentStep={currentStep} totalSteps={5} />
+        )}
 
         {/* Main Content */}
         <div className="bg-white rounded-xl shadow-xl p-10 animate-fadeIn">
           <Routes>
-            <Route path="/" element={<Navigate to="/step/1" replace />} />
+            <Route path="/" element={<Home />} />
             <Route path="/step/1" element={<PatientSelection />} />
             <Route path="/step/2" element={<DataReview />} />
             <Route path="/step/3" element={<RiskAssessment />} />
             <Route path="/step/4" element={<TreatmentRecommendations />} />
             <Route path="/step/5" element={<Summary />} />
+            <Route path="/about" element={<About />} />
           </Routes>
         </div>
 
